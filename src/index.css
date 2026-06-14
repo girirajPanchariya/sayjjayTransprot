@@ -1,0 +1,22 @@
+@import "tailwindcss";
+.watermark-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.watermark-bg::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 35%; /* Shifted left of center */
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background-image: url('https://seaway-trans.vercel.app/images/logo.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.05; /* Faint cloud-like opacity */
+  filter: blur(8px); /* The "foggy" effect */
+  pointer-events: none;
+  z-index: 0;
+}

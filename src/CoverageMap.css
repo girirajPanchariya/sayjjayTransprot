@@ -1,0 +1,36 @@
+
+@keyframes highlightCountry {
+  0%, 100% {
+    fill: #6488b7;
+    stroke: #ffffff;
+  }
+  50% {
+    fill: #9fa4ab;
+    stroke: #ffffff;
+  }
+}
+
+/* Base animated st
+
+
+/* ============================= */
+/* 2. HOVER EFFECT (FIXED)      */
+/* ============================= */
+
+#coverage svg path:hover,
+#coverage svg polygon:hover {
+  fill: border !important;        /* DO NOT override animation fill */
+  stroke: #1b1b1a !important;       /* only border highlight */
+  stroke-width: 2px;
+  cursor: pointer;
+}
+
+
+/* ============================= */
+/* 3. OPTIONAL: SMOOTH BASE SVG  */
+/* ============================= */
+
+#coverage svg path,
+#coverage svg polygon {
+  transition: stroke 0.25s ease, fill 0.25s ease;
+}
